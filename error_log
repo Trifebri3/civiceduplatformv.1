@@ -1,0 +1,14 @@
+[24-Mar-2026 22:35:25 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.2.30. in /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/autoload_real.php(25): require()
+#1 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/autoload.php(22): ComposerAutoloaderInitc57754c93ae34ac3b9b716a0fd2f2149::getLoader()
+#2 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/artisan(10): require('/home/u24195371...')
+#3 {main}
+  thrown in /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/platform_check.php on line 22
+[25-Mar-2026 08:14:23 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.4.0". You are running 8.2.30. in /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/platform_check.php:22
+Stack trace:
+#0 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/autoload_real.php(25): require()
+#1 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/autoload.php(22): ComposerAutoloaderInitc57754c93ae34ac3b9b716a0fd2f2149::getLoader()
+#2 /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/artisan(10): require('/home/u24195371...')
+#3 {main}
+  thrown in /home/u241953714/domains/civic.instituthijauindonesia.or.id/laravel_core/vendor/composer/platform_check.php on line 22
